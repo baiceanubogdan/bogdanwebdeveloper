@@ -1,15 +1,5 @@
-Hi there! 👋
-I'm Bogdan, a student passionate about programming and constantly experimenting with different digital tools and programming languages. I enjoy building projects, learning new technologies, and pushing the boundaries of what I can create.
+Hey, I'm **Bogdan** — a Civil Engineering student with a Computer Science background.
 
-🚀 About Me
-🔧 I love coding and exploring new technologies.
-🏍️ Big fan of motorcycles!
-🌍 I enjoy interacting with people from different cultures.
+I like building web projects, tinkering with cybersecurity & AI, and finding practical ways to connect tech with the real world. Outside of code, you'll probably find me behind a camera or working on community projects.
 
-
-🛠️ Technologies & Tools
-I'm always exploring new stacks, but here are some I work with:
-
-Frontend: React, Svelte, SvelteKit, HTML, CSS, JavaScript
-Backend: Node.js, Express, Prisma
-Other Tools: Git, Docker, and more!
+Feel free to check out my repos or reach out: [baiceanubm@gmail.com](mailto:baiceanubm@gmail.com)
